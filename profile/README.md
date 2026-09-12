@@ -1,18 +1,13 @@
-# Inmersion Biotechnology
+# Inmersion-Biotech
 
-Biotechnology-focused learning and application projects spanning applied mathematics, organic chemistry, botany, and plant science.
+Software and learning projects around biotechnology, quantitative study, and scientific visualization.
 
-The organization is a home for focused experiments and educational products that connect scientific concepts with interactive software, visual models, and deliberate practice.
+## Areas
 
-## Public project
+`Biotechnology` · `Quantitative learning` · `Scientific visualization` · `Botany / plant science` · `Organic chemistry`
 
-- [Math-Biotech-Project](https://github.com/Inmersion-Biotech/Math-Biotech-Project) — mathematics and biotechnology learning laboratory with interactive lessons, visualizations, PWA support, and calculation tools.
+## Public work
 
-Additional work is intentionally kept private while it is being developed and validated. Each repository README remains the source of truth for project status and capabilities.
+- [Math-Biotech-Project](https://github.com/Inmersion-Biotech/Math-Biotech-Project) — mathematics and biotechnology learning lab with interactive lessons, deterministic calculations, 3D visualization, and PWA support.
 
-## Working principles
-
-- Science-first explanations and careful scope
-- Honest distinction between implemented features and roadmap items
-- Privacy-conscious handling of study and progress data
-- Reusable, accessible, and testable software foundations
+Some projects remain private while they are being developed and validated. Individual repository READMEs describe current capabilities and project status.
